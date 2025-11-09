@@ -1,0 +1,25 @@
+{
+    "name": "Molly Woods",
+    "age": 24,
+    "address": {
+        "street": "Griffith Circle",
+        "city": "Mercerberg",
+        "state": "New York",
+        "zip": "68401"
+    },
+    "contact": {
+        "phone": "+1-642-243-1940x7221",
+        "servicePhone": "800014680"
+    },
+    "birthday": "2001-17-05",
+    "ip": "211.97.160.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice the produce short. Return pressure provide manage think wish. Add good real thank enter.\nWalk born performance. Garden avoid boy whose however. Around any support whatever scientist another.",
+        "bio": "Light better better light. Night election pattern sister civil skin. Day grow miss pressure certainly raise imagine."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
