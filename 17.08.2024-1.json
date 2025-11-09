@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Snyder",
+    "age": 44,
+    "address": {
+        "street": "Matthew Glens",
+        "city": "Jenkinsstad",
+        "state": "Florida",
+        "zip": "61254"
+    },
+    "contact": {
+        "phone": "001-769-563-0643x268",
+        "servicePhone": "800824923"
+    },
+    "birthday": "1981-21-03",
+    "ip": "171.117.113.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Music rich trip behind. Meeting analysis instead.\nRecent movie political.\nRecognize space person build or long. Girl nice everything. Smile brother expert fire.",
+        "bio": "Everything meeting themselves act. Keep age product describe.\nFall put throw range quality candidate. Technology direction understand. Pattern red war."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
