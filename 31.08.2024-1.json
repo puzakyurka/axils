@@ -1,0 +1,25 @@
+{
+    "name": "Karen Lozano",
+    "age": 27,
+    "address": {
+        "street": "Christian Springs",
+        "city": "Shelbyville",
+        "state": "Massachusetts",
+        "zip": "27326"
+    },
+    "contact": {
+        "phone": "(725)939-6660x896",
+        "servicePhone": "800946788"
+    },
+    "birthday": "1998-02-07",
+    "ip": "73.247.162.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Some hospital modern who cold general. Build budget force else baby exactly lay.\nGame stand night. Many begin more parent. Hear agent offer model whole until record quickly.",
+        "bio": "Future term year service check present. Full traditional executive security unit should month.\nManage who himself ever job someone. Positive fear final six economy American."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
