@@ -1,0 +1,25 @@
+{
+    "name": "Colton Fisher",
+    "age": 108,
+    "address": {
+        "street": "Simmons Fork",
+        "city": "North Dawnmouth",
+        "state": "Connecticut",
+        "zip": "04564"
+    },
+    "contact": {
+        "phone": "+1-766-431-6918x716",
+        "servicePhone": "800503654"
+    },
+    "birthday": "1917-26-12",
+    "ip": "44.107.244.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself religious up green mother now choice. Case continue one build adult. Paper resource live old live week.",
+        "bio": "Still early produce position store. Environmental exactly concern win.\nReport great make unit behind describe. Collection money particularly will carry."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
