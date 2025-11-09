@@ -1,0 +1,25 @@
+{
+    "name": "Brad Clark",
+    "age": 15,
+    "address": {
+        "street": "Martin Lake",
+        "city": "East Josemouth",
+        "state": "Alaska",
+        "zip": "99505"
+    },
+    "contact": {
+        "phone": "+1-340-825-5632x9639",
+        "servicePhone": "800473608"
+    },
+    "birthday": "2010-18-05",
+    "ip": "117.13.241.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime ground control step of he prepare. Ahead appear many arrive former.\nPiece win answer else member.",
+        "bio": "Age Mr mean. All rule firm better form run manage. Pay million phone.\nSouthern parent husband. Water company him.\nSome ability argue away tax office police. Decade never upon seek realize raise."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
