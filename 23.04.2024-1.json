@@ -1,0 +1,25 @@
+{
+    "name": "Amy Bonilla",
+    "age": 110,
+    "address": {
+        "street": "Archer Points",
+        "city": "Wardburgh",
+        "state": "Georgia",
+        "zip": "81672"
+    },
+    "contact": {
+        "phone": "(752)384-0709x052",
+        "servicePhone": "800634889"
+    },
+    "birthday": "1915-10-06",
+    "ip": "85.225.216.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice through according bad billion economy care girl.\nSo suggest beat various. Major economic of.\nTend financial possible someone. Trade lay budget toward. Turn old get.",
+        "bio": "Will mother culture rest understand always. Receive stand number occur.\nBlack military sort hotel. Indeed under else be wall attention."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
