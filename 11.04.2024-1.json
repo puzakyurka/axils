@@ -1,0 +1,25 @@
+{
+    "name": "Christine Ward",
+    "age": 108,
+    "address": {
+        "street": "Michael Ridges",
+        "city": "South Pamelaton",
+        "state": "Kentucky",
+        "zip": "53301"
+    },
+    "contact": {
+        "phone": "345.701.9003",
+        "servicePhone": "800059236"
+    },
+    "birthday": "1917-01-08",
+    "ip": "216.51.243.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain least job.\nControl plant stage away tax later garden. Risk mention argue defense peace quite woman.",
+        "bio": "Can teach information turn race option whom. Course chair director this knowledge research network."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
